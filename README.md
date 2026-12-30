@@ -20,6 +20,7 @@ List of podcasts which are helpful for software engineers/programmers.
 
 * [.NET](#net)
 * [Agile](#agile)
+* [Artificial Intelligence](#artificial-intelligence)
 * [Android](#android)
 * [BSD](#bsd)
 * [C++](#c)
@@ -131,6 +132,78 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Daily
   * **Runtime**: 5 - 20 mins, regularly ~10 mins
 
+## Artificial Intelligence
+
+* [Dwarkesh Podcast](https://www.dwarkesh.com/podcast)
+
+  * **Description**: Deeply researched long-form interviews, heavily focused on frontier AI, alignment, robotics and the people building them, with occasional history/economics episodes. Transcripts and essays accompany episodes.
+  * **Host**: Dwarkesh Patel
+  * **Frequency**: Varies, roughly once a fortnight
+  * **Runtime**: 25 - 100 mins, regularly ~70 mins
+
+* [Google DeepMind: The Podcast](https://deepmind.google/the-podcast/)
+
+  * **Description**: Mathematician Hannah Fry goes inside Google DeepMind to interview its researchers on Gemini, AGI, AI for science, safety and economics. A frontier lab's own show, running since 2019 in seasons.
+  * **Host**: Professor Hannah Fry
+  * **Frequency**: Monthly overall, roughly fortnightly in season
+  * **Runtime**: 38 - 55 mins, regularly ~45 mins
+
+* [How I AI](https://www.chatprd.ai/how-i-ai)
+
+  * **Description**: Practical, workflow-level episodes on actually using AI tools at work — guests screen-share how they build with coding agents and models, and the host benchmarks new model releases hands-on.
+  * **Host**: Claire Vo
+  * **Frequency**: Weekly or more
+  * **Runtime**: 20 - 45 mins, regularly ~35 mins
+
+* [Latent Space: The AI Engineer Podcast](https://latent.space/pods)
+
+  * **Description**: Technical interviews with the people building foundation models, agents, AI infrastructure and developer tools, aimed at working AI engineers rather than a general audience.
+  * **Host**: swyx (Shawn Wang) with Alessio Fanelli and rotating co-hosts
+  * **Frequency**: 2 - 3 times a week
+  * **Runtime**: 30 - 125 mins, regularly ~85 mins
+
+* [Machine Learning Street Talk (MLST)](https://www.mlst.ai/about)
+
+  * **Description**: In-depth technical conversations on machine learning, cognitive science, neuroscience and philosophy of mind with researchers working on language, agency, formal methods and model internals.
+  * **Host**: Dr Tim Scarfe, with regular co-interviewer Dr Keith Duggar
+  * **Frequency**: Once a week
+  * **Runtime**: 45 - 100 mins, regularly ~70 mins
+
+* [No Priors: Artificial Intelligence | Technology | Startups](https://podcasts.apple.com/us/podcast/no-priors-artificial-intelligence-technology-startups/id1668002688)
+
+  * **Description**: Conversations with leading AI engineers, researchers and founders on AGI timelines, agents, infrastructure and AI startups, from Conviction's Sarah Guo and investor Elad Gil.
+  * **Host**: Sarah Guo, Elad Gil
+  * **Frequency**: Once a week
+  * **Runtime**: 28 - 60 mins, regularly ~40 mins
+
+* [The AI Daily Brief: Artificial Intelligence News and Analysis](https://www.aidailybrief.ai/)
+
+  * **Description**: A daily briefing on the most important AI news — model releases, lab competition, enterprise adoption and policy — with analysis rather than headline-reading.
+  * **Host**: Nathaniel Whittemore (NLW)
+  * **Frequency**: Daily
+  * **Runtime**: 24 - 55 mins, regularly ~30 mins
+
+* [The Cognitive Revolution](https://www.cognitiverevolution.ai)
+
+  * **Description**: Long interviews with AI builders, researchers and safety/policy experts on frontier models, agents, evals and deployment, plus AI:AM news-analysis episodes.
+  * **Host**: Nathan Labenz, Erik Torenberg
+  * **Frequency**: Twice a week
+  * **Runtime**: 75 - 155 mins, regularly ~110 mins
+
+* [The Every Podcast](https://podcasts.apple.com/us/podcast/the-every-podcast/id1719789201)
+
+  * **Description**: Every's flagship show: founders, researchers and operators on how they build with and work alongside AI, plus behind-the-scenes looks at Every's own AI-native team. Formerly AI & I.
+  * **Host**: Dan Shipper, Natalia Quintero
+  * **Frequency**: Once a week
+  * **Runtime**: 29 - 66 mins, regularly ~40 mins
+
+* [Training Data](https://sequoiacap.com/podcasts)
+
+  * **Description**: Sequoia Capital partners interview leading AI builders and researchers — lab researchers, infrastructure and robotics founders — on where the technology and its business implications are heading.
+  * **Host**: Sonya Huang, Pat Grady and other Sequoia Capital partners
+  * **Frequency**: Once a week
+  * **Runtime**: 30 - 70 mins, regularly ~50 mins
+
 ## Android
 
 * [Android Developers Backstage](https://feeds.feedburner.com/blogspot/AndroidDevelopersBackstage)
@@ -139,6 +212,13 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Host**: Romain Guy @[romainguy](https://twitter.com/romainguy), Chet Haase @[chethasse](https://twitter.com/chethaase), Tor Norbye @[tornorbye](https://twitter.com/tornorbye)
   * **Frequency**: Once a month
   * **Runtime**: 30 - 60 mins, regularly ~55 mins
+
+* [Android Faithful](https://shows.acast.com/android-faithful)
+
+  * **Description**: Weekly Android news, Pixel/Galaxy hardware, apps, Wear OS and Android XR, from the former All About Android team.
+  * **Host**: Jason Howell, Ron Richards, Huyen Tue Dao, Florence Ion
+  * **Frequency**: Once a week
+  * **Runtime**: 85 - 95 mins, regularly ~90 mins
 
 * [Context Podcast](https://github.com/artem-zinnatullin/TheContext-Podcast)
 
@@ -289,6 +369,13 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Host**: Aaron Delp @[aarondelp](https://twitter.com/aarondelp), Brian Gracely @[bgracely](https://twitter.com/bgracely)
   * **Frequency**: Once a week
   * **Runtime**: 10 - 20 mins, regularly ~15 mins
+
+* [Last Week in AWS Podcast](https://www.lastweekinaws.com/podcast/)
+
+  * **Description**: Corey Quinn's snarky weekly filter of AWS news (the AWS Morning Brief), straining signal from the torrent of AWS announcements. Distinct from his interview show Screaming in the Cloud.
+  * **Host**: Corey Quinn
+  * **Frequency**: Once a week
+  * **Runtime**: 3 - 11 mins, regularly ~6 mins
 
 ## Community/Inspiration
 
@@ -912,6 +999,13 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Approximately once a month
   * **Runtime**: 30 - 70 mins, regularly ~45 mins
 
+* [Lex Fridman Podcast](https://lexfridman.com/podcast)
+
+  * **Description**: Very long-form interviews, frequently with AI researchers and engineers, alongside broader science and culture guests.
+  * **Host**: Lex Fridman
+  * **Frequency**: Varies, roughly once a week
+  * **Runtime**: 120 - 240 mins, regularly ~180 mins
+
 * [The Manifest](https://manifest.fm/)
 
   * **Description**: A podcast all about package management. Each episode is a conversation with someone from the world of package management, covering how they got into the field, the architectural details of their work, and the communities around the tools.
@@ -943,6 +1037,13 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Description**: Analysis and explanations about application development and management at scale. Roundtable discussion with technologists, analysts and journalists, interviews with practitioners, demonstrations of software and services.
   * **Frequency**: Various
   * **Runtime**: _unknown_
+
+* [The Pragmatic Engineer](https://newsletter.pragmaticengineer.com/archive)
+
+  * **Description**: Deep-dive interviews with experienced engineers and engineering leaders on building software at Big Tech and startups — distributed systems, platforms, engineering management and AI-native development. Companion to the Pragmatic Engineer newsletter.
+  * **Host**: Gergely Orosz
+  * **Frequency**: Once a week
+  * **Runtime**: 80 - 110 mins, regularly ~90 mins
 
 * [Productivity in Tech](https://feeds.transistor.fm/productivity-in-tech-podcast)
 
@@ -990,6 +1091,13 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Description**: Request For Commits explores different perspectives in open source sustainability. Hosts Nadia Eghbal and Mikeal Rogers dive deep into the trials and tribulations of being an open source maintainer, building communities, and navigating the business side of software. Common topics include software licensing, copyright, documentation, governance models, funding platforms such as Open Collective, Kickstarter, etc., measuring success, and more.
   * **Frequency**: Approximately twice a month
   * **Runtime**: 40 - 80 mins, regularly ~60 mins
+
+* [Signals and Threads](https://signalsandthreads.com/)
+
+  * **Description**: Jane Street's Ron Minsky talks with engineers about clock synchronisation, reliable multicast, build systems, reconfigurable hardware, programming languages and agentic coding. Low cadence, very high signal.
+  * **Host**: Ron Minsky
+  * **Frequency**: Monthly / irregular
+  * **Runtime**: 85 - 110 mins, regularly ~95 mins
 
 * [Software Defined Talk](https://www.softwaredefinedtalk.com/) ([RSS](https://feeds.fireside.fm/sdt/rss))
 
@@ -1091,6 +1199,13 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
 
 ## Go Programming Language
 
+* [Cup o' Go](https://feeds.transistor.fm/cup-o-go)
+
+  * **Description**: A weekly round-up of Go community news — releases, security fixes, language proposals and conferences — often with an interview. The news complement to Go Time.
+  * **Host**: Jonathan Hall, Shay Nehmad
+  * **Frequency**: Once a week
+  * **Runtime**: 30 - 75 mins, regularly ~45 mins
+
 * [Go Time](https://changelog.com/gotime) (by [Changelog](https://changelog.com))
 
   * **Description**: A panel of Go experts and special guests discuss the Go programming language, the community, and everything in between.
@@ -1120,6 +1235,14 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Host**: Suvinay Subramanian, Lisa Hsu
   * **Frequency**: Varies
   * **Runtime**: 45 - 75 mins, regularly ~60 mins
+
+* [Oxide and Friends](https://oxide-and-friends.transistor.fm/)
+
+  * **Description**: Oxide Computer Company's weekly live show, released as a podcast: computer history, hardware bring-up, systems software, startups and engineering rigour, with guests from across the industry.
+  * **Host**: Bryan Cantrill, Adam Leventhal
+  * **Frequency**: Once a week
+  * **Runtime**: 80 - 140 mins, regularly ~95 mins
+
 * [Wearing Flip-Flops](https://wearing-flip-flops.com)
 
   * **Description**: Hardware podcast for chip designers: verification, EDA, emulation and the silicon behind AI, with engineers from Cadence, Synopsys, Google and AWS.
@@ -1214,6 +1337,13 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Host**: Kito D. Mann, Ian Hlavats, Daniel Hinojosa
   * **Frequency**: Approximately once a month
   * **Runtime**: 50 - 105 mins, regularly ~70 mins
+
+* [Inside Java Podcast](https://inside.java/podcast/)
+
+  * **Description**: Oracle's own Java show, from the people who make Java: language and JVM evolution, OpenJDK projects (Loom, Panama, Valhalla, Babylon), platform security, plus Inside Java Newscast and Ask the Architects strands.
+  * **Host**: Engineers on Oracle's Java Developer Relations team, including Nicolai Parlog and Lize Raes
+  * **Frequency**: Every one to two weeks
+  * **Runtime**: 14 - 45 mins, regularly ~22 mins
 
 * [Java Pub House](http://www.javapubhouse.com)
 
