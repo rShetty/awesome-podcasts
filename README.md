@@ -67,7 +67,7 @@ List of podcasts which are helpful for software engineers/programmers.
 
 ## .NET
 
-* [.NET Rocks](https://www.dotnetrocks.com/) ([Stitcher](https://www.stitcher.com/podcast/net-rocks))
+* [.NET Rocks](https://www.dotnetrocks.com/)
 
   * **Description**: .NET Rocks! is a weekly talk show for anyone interested in programming on the Microsoft .NET platform. The shows range from introductory information to hardcore geekiness.
   * **Host**: Carl Franklin @[carlfranklin](https://twitter.com/carlfranklin), Richard Campbell @[richcampbell](https://twitter.com/richcampbell)
@@ -103,7 +103,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
 
 ## Agile
 
-* [Agile For Humans](https://ryanripley.com/agile-for-humans/)
+* [Agile For Humans](https://agileforhumans.com/)
 
   * **Description**: Interviews people about Agile and becoming better at Agile
   * **Host**: Ryan Ripley @[ryanripley](https://twitter.com/ryanripley)
@@ -139,13 +139,6 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Host**: Romain Guy @[romainguy](https://twitter.com/romainguy), Chet Haase @[chethasse](https://twitter.com/chethaase), Tor Norbye @[tornorbye](https://twitter.com/tornorbye)
   * **Frequency**: Once a month
   * **Runtime**: 30 - 60 mins, regularly ~55 mins
-
-* [Android Snacks](http://androidsnacks.com)
-
-  * **Description**: The TL;DR of last weeks Android developer news
-  * **Host**: Mike Scamell @[MikeSamell](https://twitter.com/mikescamell)
-  * **Frequency**: Once a week
-  * **Runtime**: 5 - 10 mins, regularly 5 mins
 
 * [Context Podcast](https://github.com/artem-zinnatullin/TheContext-Podcast)
 
@@ -213,7 +206,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Weekly
   * **Runtime**: 35-50 minutes
 
-* [Developing Up](https://www.developingup.com) ([iTunes](https://itunes.apple.com/us/podcast/developing-up/id1156687172) | [Spotify](https://podcasters.spotify.com/podcast/7MyRmNelPO3mmGQWVkn2mR) | [Stitcher](http://www.stitcher.com/podcast/the-developing-up-podcast/developing-up?refid=stpr) | [Google Play](https://playmusic.app.goo.gl/?ibi=com.google.PlayMusic&isi=691797987&ius=googleplaymusic&apn=com.google.android.music&link=https://play.google.com/music/m/I237lq4vkdps524gplhriy3zf3q?t%3DDeveloping_Up%26pcampaignid%3DMKT-na-all-co-pr-mu-pod-16)
+* [Developing Up](https://www.developingup.com) ([iTunes](https://itunes.apple.com/us/podcast/developing-up/id1156687172)
 
   * **Description**: A podcast focused on the non-technical side of being a developer, because having a career in development about more than writing code.
   * **Host**: Michael Miles @[mikemiles86](https://twitter.com/mikemiles86)
@@ -234,24 +227,18 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Weekly(ish)
   * **Runtime**: 60 - 80 mins
 
-* [From The Source](http://www.fromsourcepod.com/) ([Spotify](https://open.spotify.com/show/0OpoyHy2U3Ev9n9gpYD3Zr) | [iTunes](https://itunes.apple.com/us/podcast/from-the-source/id1448339160) | [Stitcher](https://www.stitcher.com/podcast/michelle-brenner/from-the-source?refid=stpr))
+* From The Source ([Spotify](https://open.spotify.com/show/0OpoyHy2U3Ev9n9gpYD3Zr) | [iTunes](https://itunes.apple.com/us/podcast/from-the-source/id1448339160))
 
   * **Description**: From the Source is an interview show that answers the question of what tech jobs are really like, both the good and the boring.
   * **Host**: Michelle Brenner @[michellelynneb](https://twitter.com/michellelynneb)
   * **Frequency**: Biweekly
   * **Runtime**: 20-40 minutes
 
-* [Learn To Code With Me](https://learntocodewith.me/podcast/) ([Soundcloud](https://soundcloud.com/laurence-bradford) | [iTunes](https://itunes.apple.com/us/podcast/learn-to-code-with-me/id1106620664) | [Stitcher](https://www.stitcher.com/podcast/learn-to-code-with-me))
+* [Learn To Code With Me](https://learntocodewith.me/podcast/) ([Soundcloud](https://soundcloud.com/laurence-bradford) | [iTunes](https://itunes.apple.com/us/podcast/learn-to-code-with-me/id1106620664))
   * **Description**: Conversations with developers at different points in their career, with topics ranging from learning the basics to rebounding from burnout.
   * **Host**: Laurence Bradford @[learncodewithme](https://twitter.com/learncodewithme)
   * **Frequency**: Once a week
   * **Runtime**: 30 - 40 mins, regularly ~35 mins
-
-* [Pursuit Podcast](http://pursuit.tech/)
-  * **Description**: Conversations with various people working in tech on their area of expertise - all range of topics related to tech career.
-  * **Host**: Jessica Rose [@jesslynnrose](https://twitter.com/jesslynnrose)
-  * **Frequency**: About once a month
-  * **Runtime**: ~30 minutes
 
 * [Rushing Forward](https://polelo.co/frequencies/zzh9zg1P4Ju) | [Spotify](https://open.spotify.com/show/1on27DhZYOm96mMaqJG9EN?si=d0J1gLkfQZK-NBhIriMHug)
   * **Description**: Conversations on stuff people go through - juggling adulting and trying to make something of themselves in your career, sharing pit falls, struggles and achievements - We're Icarus and we're trying not to heed to pull of the giant revolving sphere that is life because it. can. burn. you. out.
@@ -272,13 +259,6 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Host**: Frances Coronel [@fvcproductions](https://twitter.com/fvcproductions)
   * **Runtime**: ~1 hour
 
-* [Using Reflection](http://www.usingreflection.com/)
-
-  * **Description**: Engineers reflect on what they've learned about being effective professionals, working in teams and themselves.
-  * **Host**: Mark S. Weiss @[marksweiss](https://twitter.com/marksweiss)
-  * **Frequency**: About twice a month
-  * **Runtime**: 35-50 minutes
-
 ## Clojure
 
 * [Cognicast](http://blog.cognitect.com/cognicast)
@@ -294,7 +274,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Every other week
   * **Runtime**: 50 - 105 mins, regularly ~75 mins
 
-* [The REPL](https://www.therepl.net) ([iTunes](https://geo.itunes.apple.com/ca/podcast/feed/id1434612191?at=11lLuB) | [Overcast](https://overcast.fm/itunes1434612191) | [Castro](https://castro.fm/itunes/itunes1434612191) | [Pocket Casts](http://pca.st/itunes/1434612191))
+* [The REPL](https://www.therepl.net) ([iTunes](https://geo.itunes.apple.com/ca/podcast/feed/id1434612191?at=11lLuB) | [Overcast](https://overcast.fm/itunes1434612191) | [Pocket Casts](http://pca.st/itunes/1434612191))
 
   * **Description**: The podcast talks with the creators of Clojure programs and libraries. They go into the technical underpinnings, their motivations for creating it, features they’re proud of, and what they learnt along the way.
   * **Host**: Daniel Compton @[danielwithmusic](https://twitter.com/danielwithmusic)
@@ -340,25 +320,19 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Twice a month
   * **Runtime**: ~30-45 mins
  
-* [Citizen Web3](https://www.citizenweb3.com/episodes) ([iTunes](https://podcasts.apple.com/podcast/citizen-web3/id1510241147) | [Google Play](https://podcasts.google.com/feed/aHR0cHM6Ly9hbmNob3IuZm0vcy8xZTJkNjcyMC9wb2RjYXN0L3Jzcw==) | [Pocket Cast](https://pca.st/g9vkfbgu) | [Overcast](https://overcast.fm/itunes1510241147/) | [Spotify](https://open.spotify.com/show/4pwsjBsgY1C5XCyRoslbSn))
+* [Citizen Web3](https://www.citizenweb3.com/episodes) ([iTunes](https://podcasts.apple.com/podcast/citizen-web3/id1510241147) | [Pocket Cast](https://pca.st/g9vkfbgu) | [Overcast](https://overcast.fm/itunes1510241147/) | [Spotify](https://open.spotify.com/show/4pwsjBsgY1C5XCyRoslbSn))
 
   * **Description**: Web3-focused podcast, discovering the people that contribute to building the decentralized world and turn code into decentralized applications.
   * **Host**: Serejandmyself @[serejandmyself](https://twitter.com/serejandmyself)
   * **Frequency**: Once a week
   * **Runtime**: 45 - 60 minutes
 
-* [EmacsCast](https://emacscast.org/) ([iTunes](https://itunes.apple.com/fi/podcast/emacscast/id1421123475) | [Google Play](https://play.google.com/music/m/Ibuxcgna6nqgyg7yrolgqu5bi6m?t%3DEmacsCast) | [Pocket Cast](https://pca.st/CxE9) | [Overcast](https://overcast.fm/itunes1421123475/emacscast) | [Youtube](https://www.youtube.com/channel/UCEfFUaIkjbI06PhALdcXNVA))
+* [EmacsCast](https://emacscast.org/) ([iTunes](https://itunes.apple.com/fi/podcast/emacscast/id1421123475) | [Pocket Cast](https://pca.st/CxE9) | [Overcast](https://overcast.fm/itunes1421123475/emacscast) | [Youtube](https://www.youtube.com/channel/UCEfFUaIkjbI06PhALdcXNVA))
 
   * **Description**: Exploring the world of Emacs as a beginner, learning how to grow a wonderful tool out of raw materials and with community's help.
   * **Host**: Rakhim Davletkaliyev @[freetonik](https://twitter.com/freetonik)
   * **Frequency**: Once a month
   * **Runtime**: 20 - 45 mins
-
-* [Full Stack Cast](https://podcast.fullstackfest.com/)
-
-  * **Description**: Interviews to past and future speakers of the Full Stack Fest conference, focusing on personal experiences and their personal journeys.
-  * **Frequency**: Once a month
-  * **Runtime**: 50 - 80 mins
 
 * [Greater than Code](https://www.greaterthancode.com/)
 
@@ -366,28 +340,28 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a week
   * **Runtime**: 45 - 75 minutes, regularly ~55 mins
 
-* [Learn To Code With Me](https://learntocodewith.me/podcast/) ([Soundcloud](https://soundcloud.com/laurence-bradford) | [iTunes](https://itunes.apple.com/us/podcast/learn-to-code-with-me/id1106620664) | [Stitcher](https://www.stitcher.com/podcast/learn-to-code-with-me))
+* [Learn To Code With Me](https://learntocodewith.me/podcast/) ([Soundcloud](https://soundcloud.com/laurence-bradford) | [iTunes](https://itunes.apple.com/us/podcast/learn-to-code-with-me/id1106620664))
 
   * **Description**: For aspiring techies and self-taught coders looking to transition into the tech industry.
   * **Host**: Laurence Bradford @[learncodewithme](https://twitter.com/learncodewithme)
   * **Frequency**: Once a week
   * **Runtime**: 30 - 40 mins, regularly ~35 mins
 
-* [Open source developer podcast](https://anchor.fm/opensourcedeveloperpod) ([iTunes](https://podcasts.apple.com/us/podcast/open-source-developer-podcast/id1460692169?l) | [Google Play](https://podcasts.google.com/?feed=aHR0cHM6Ly9hbmNob3IuZm0vcy9hOWE2MWE0L3BvZGNhc3QvcnNz) | [Spotify](https://open.spotify.com/show/0i5e94uXJ0t1UPPZKHZdE8))
+* [Open source developer podcast](https://anchor.fm/opensourcedeveloperpod) ([Spotify](https://open.spotify.com/show/0i5e94uXJ0t1UPPZKHZdE8))
 
   * **Description**: Looking at open source including projects, community and people.
   * **Host**: James Perkins @[james_r_perkins](https://twitter.com/james_r_perkins)
   * **Frequency**: Once a week
   * **Runtime**: 10-25mins usually around 15 minutes.
 
-* [Semaphore Uncut](https://semaphoreci.com/podcast) ([iTunes](https://podcasts.apple.com/us/podcast/semaphore-uncut/id1463768812) | [Google Play](https://play.google.com/music/m/Iab47jnyhhd2sxau25rnhmkxdom?t=Semaphore_Uncut) | [Spotify](https://open.spotify.com/show/6Tqtzmt78HtlMeNROHAgzh))
+* [Semaphore Uncut](https://semaphoreci.com/podcast) ([iTunes](https://podcasts.apple.com/us/podcast/semaphore-uncut/id1463768812) | [Spotify](https://open.spotify.com/show/6Tqtzmt78HtlMeNROHAgzh))
 
   * **Description**: Software industry pros discuss problems they’re currently solving with the products they're working on.
   * **Host**: Darko Fabijan @[darkofabijan](https://twitter.com/darkofabijan)
   * **Frequency**: At least once every two weeks
   * **Runtime**:  ~30 mins
   
-* [Stories From the Workshop](https://anvil.works/podcast) ([iTunes](https://podcasts.apple.com/gb/podcast/stories-from-the-workshop/id1464504795) | [Spotify](https://open.spotify.com/show/2b2Sf0xGLvEXRfTeKeMWC9?si=QjZvPXmIRMekyc4u82h4yg))
+* [Stories From the Workshop](https://anvil.works/podcast) ([Spotify](https://open.spotify.com/show/2b2Sf0xGLvEXRfTeKeMWC9?si=QjZvPXmIRMekyc4u82h4yg))
   * **Description**: Experts are solving problems in lots of different fields by building web apps. Each episode, an expert from an interesting field talks about what they do, and how they’re building software to solve their problems.  
   * **Host**: Meredydd Luff @[meredydd](https://twitter.com/meredydd)
   * **Frequency**: Once a month
@@ -408,12 +382,6 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
 
 ## Developer Relations
 
-* [DevRelChat](http://devrelchat.dev/)
-  * **Description**: Developer Relations Conversations delivered in Audio & Video formats with leading industry specialist for the community.#DevRelChat
-  * **Frequency**: Twice a Month
-  * **Host**: Shodipo Ayomide @[developerayo](https://twitter.com/developerayo)
-  * **Runtime**: 30 - 45 min, regularly ~35 mins
-
 * [Open Source Startup Podcast](https://oss-startup-podcast.launchnotes.io/)
   * **Description**: Learn how to build an open-source startup from the founders of Chronosphere, Vercel, MongoDB, DBT, mobile.dev and more! 
   * **Frequency**: Roughly once a week
@@ -426,16 +394,15 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Host**: Jack Bridger @[jacksbridger](https://twitter.com/jacksbridger)
   * **Runtime**: ~20 mins
 
-
 ## Data Management
 
-* [The Data Engineering Show](https://www.dataengineeringshow.com/subscribe)
+* [The Data Engineering Show](https://www.dataengineeringshow.com/)
   * **Description**: The DATA BROS talk to top data engineers from tech-forward brands about how they address their biggest data challenges.
   * **Frequency**: Once a week
   * **Host**: Eldad and Boaz Farkash 
   * **Runtime**: 30 - 60 min, regularly ~45 mins
 
-* [Big Data Beard](https://bigdatabeard.com/subscribe-to-podcast/)
+* [Big Data Beard](https://bigdatabeard.com/)
   * **Description**: Sharing crumbs of knowledge and experience collected from working in the big data ecosystem.
   * **Frequency**: Once a week
   * **Host**: Cory Minto, et al.
@@ -545,7 +512,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a month
   * **Runtime**: 20 - 35 mins, regularly ~30 mins
 
-* [ocdlevel Machine Learning Guide](http://ocdevel.com/podcasts/machine-learning)
+* [ocdlevel Machine Learning Guide](https://ocdevel.com/mlg)
 
   * **Description**: Podcast that teaches high level fundamentals of Machine Learning with exercises
   * **Host**: Tyler Renelle @[lefnire](https://twitter.com/lefnire)
@@ -592,7 +559,6 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Host**: Lauren Burke @[lauren_e_burke](https://twitter.com/lauren_e_burke)
   * **Frequency**: Every three weeks
   * **Runtime**: 30 - 60 mins, regularly ~45 mins
-
 
 ## Devops
 
@@ -739,7 +705,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a week
   * **Runtime**: 45 - 70 mins, regularly ~55 mins
 
-* [Away from keyboard](http://awayfromthekeyboard.com/) ([Soundcloud](https://soundcloud.com/awayfromthekeyboardpodcast) | [iTunes](https://itunes.apple.com/us/podcast/away-from-the-keyboard/id987544504))
+* [Away from keyboard](http://awayfromthekeyboard.com/) ([Soundcloud](https://soundcloud.com/awayfromthekeyboardpodcast))
 
   * **Description**: Away From The Keyboard is a podcast that talks to technologists and tells their stories. Stories about how they started, how they grew, how they learned, and how they unwind.
   * **Host**: Cecil Phillip @[cecilphillip](https://twitter.com/cecilphillip), Richie Rump @[jorriss](https://twitter.com/jorriss)
@@ -821,19 +787,12 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Twice a month
   * **Runtime**: 65 - 150 mins, regularly ~120 mins
 
-* [#codepunk](https://codepunk.io/tag/podcast/) ([iTunes](https://itunes.apple.com/gd/podcast/codepunk/id1114040323) | [Overcast](https://overcast.fm/itunes1114040323/codepunk) | [Android](https://subscribeonandroid.com/codepunk.io/tag/podcast/rss/))
+* #codepunk ([iTunes](https://itunes.apple.com/gd/podcast/codepunk/id1114040323) | [Overcast](https://overcast.fm/itunes1114040323/codepunk) | [Android](https://subscribeonandroid.com/codepunk.io/tag/podcast/rss/))
 
   * **Description**: A cyberculture and futurist podcast from Bill Ahern and Michael Szul that looks at the intersection of programming, advancing technology, and society.
   * **Host**:  Bill Ahern @[neurothustra](https://twitter.com/neurothustra), Michael Szul @[szul](https://twitter.com/szul)
   * **Frequency**: Twice a month
   * **Runtime**: 30 - 60 mins, regularly ~40 mins
-
-* [Complete Developer Podcast](http://completedeveloperpodcast.com)
-
-  * **Description**: Listen to a senior developer and a junior developer discuss topics about all aspects of software development from the highly technical, to patterns and principles, to soft skills.
-  * **Host**: Will Gant @[gantsoftsys](https://twitter.com/gantsoftsys), BJ Burns @[bowtiebeej]
-  * **Frequency**: Every Thursday
-  * **Runtime**: 40 - 65 mins, regularly ~60 mins
 
 * [Command Line Heroes](https://www.redhat.com/en/command-line-heroes)
 
@@ -842,14 +801,14 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Twice a month
   * **Runtime**: 25 - 30 mins, regularly ~30 mins
 
-* [The Cynical Developer](https://cynicaldeveloper.com/) ([iTunes](https://itunes.apple.com/gb/podcast/the-cynical-developer/id1169160766) | [Overcast](https://overcast.fm/itunes1169160766/the-cynical-developer) | [Stitcher](https://www.stitcher.com/podcast/the-cynical-developer) | [Podchaster](https://www.podchaser.com/podcasts/the-cynical-developer-227715) | [Player.fm](https://player.fm/series/series-1580340) | [Pocket Casts](http://pca.st/w8FN) | [PodBean](https://www.podbean.com/start-unlimited-podcast))
+* [The Cynical Developer](https://cynicaldeveloper.com/) ([iTunes](https://itunes.apple.com/gb/podcast/the-cynical-developer/id1169160766) | [Overcast](https://overcast.fm/itunes1169160766/the-cynical-developer) | [Podchaster](https://www.podchaser.com/podcasts/the-cynical-developer-227715) | [Player.fm](https://player.fm/series/series-1580340) | [Pocket Casts](http://pca.st/w8FN) | [PodBean](https://www.podbean.com/start-unlimited-podcast))
 
   * **Description**: The UK based, podcast that helps you to improve your development knowledge and career, through explaining the latest and greatest in development technology and providing you with what you need to succeed as a developer.
   * **Host**: James Studdart @[JamesStuddart](https://twitter.com/JamesStuddart)
   * **Frequency**: Once a week
   * **Runtime**: 10 - 55 mins, regularly ~40 mins
 
-* [The Dev Questions Podcast with Tim Corey](https://iamtimcorey.com/p/podcast) ([Spotify](https://open.spotify.com/show/17OuTS0Fo5iVNeZdkGXhI0?si=656e7bdb14f846c3))
+* [The Dev Questions Podcast with Tim Corey](https://iamtimcorey.buzzsprout.com/) ([Spotify](https://open.spotify.com/show/17OuTS0Fo5iVNeZdkGXhI0?si=656e7bdb14f846c3))
   * **Description**: In each episode, senior Microsoft MVP developer Tim Corey answers one question coming from some other developers about software engineering topics.
   * **Host**: Tim Corey @[IAmTimCorey](https://twitter.com/iamtimcorey)
   * **Frequency**: Once a week
@@ -908,13 +867,13 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a week
   * **Runtime**: 45 - 70 mins, regularly ~55 mins
 
-* [The freeCodeCamp Podcast](https://podcast.freecodecamp.org/) ([iTunes](https://itunes.apple.com/us/podcast/the-freecodecamp-podcast/id1313660749) | [Spotify](https://open.spotify.com/show/7CpuEnbCLIXwI6LEcbBOYP) | [Stitcher](https://www.stitcher.com/podcast/freecodecamp-podcast))
+* [The freeCodeCamp Podcast](https://podcast.freecodecamp.org/) ([iTunes](https://itunes.apple.com/us/podcast/the-freecodecamp-podcast/id1313660749) | [Spotify](https://open.spotify.com/show/7CpuEnbCLIXwI6LEcbBOYP))
 
   * **Description**: The official podcast of the freeCodeCamp.org community. Learn to code for free with millions of other people. Featuring interviews with developers from around the world, most of whom took nontraditional paths into tech.
   * **Frequency**: A new episode every Monday during seasons
   * **Runtime**: 10 - 110 minutes, varies
 
-* [Generative Art - The Podcast](https://generativeartistry.com/episodes/) ([Anchor](https://anchor.fm/generative-art) | [Google Podcasts ](https://podcasts.google.com/?feed=aHR0cHM6Ly9hbmNob3IuZm0vcy9lNTg1YzM4L3BvZGNhc3QvcnNz) | [Spotify](https://open.spotify.com/show/0QMwExF5kPn3m9QFCFZ1sw))
+* [Generative Art - The Podcast](https://generativeartistry.com/episodes/) ([Anchor](https://anchor.fm/generative-art) | [Spotify](https://open.spotify.com/show/0QMwExF5kPn3m9QFCFZ1sw))
 
   * **Description**: Tim and Ruth talk all things generative art and creative code!
   * **Host**: Ruth John @[rumyra](https://twitter.com/rumyra), Tim Holman @[twholman](https://twitter.com/twholman)
@@ -946,21 +905,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a week
   * **Runtime**: 25 - 45 mins, regularly ~30 mins
 
-* [Junior Developer Toolbox](http://juniordevelopertoolbox.com)
-
-  * **Description**: Real talk from the trenches about everyday life as a junior developer: building, maintaining, and surviving a career in software engineering.
-  * **Host**: Erin Orstrom @[eeyorestrom](https://twitter.com/eeyorestrom), Dave Harned @[davi3blu3](https://twitter.com/davi3blu3)
-  * **Frequency**: Every Other Week
-  * **Runtime**: 35 - 60 mins, regularly ~45 mins
-
-* [Kernel Panic](https://www.kernelpanicpodcast.com) ([iTunes](https://itunes.apple.com/us/podcast/kernel-panic/id1263370771) | [Google Play](https://play.google.com/music/listen?u=0#/ps/Ixemkridbxxh6gt6clmrewnphw4) | [Overcast](https://overcast.fm/itunes1263370771/kernel-panic) | [Pocket Casts](http://pca.st/X69U) | [Spotify](https://open.spotify.com/show/4nBfCX7pKhkEHOYpEhMq0Z) | [Stitcher](http://www.stitcher.com/podcast/kernel-panic?refid=stpr) | [TuneIn](https://tunein.com/radio/Kernel-Panic-p1015032/))
-
-  * **Description**: Educational podcast where tech topics are discussed by IT veterans.
-  * **Host**: David Cohen @[tutorialinux](https://twitter.com/tutorialinux), Jeff Morski @[dmbuddy](https://twitter.com/dmbuddy)
-  * **Frequency**: Approximately once a week
-  * **Runtime**: 35 - 75 mins, regularly ~50 mins
-
-* [Legacy Code Rocks](https://www.legacycode.rocks/) ([iTunes](https://itunes.apple.com/us/podcast/legacy-code-rocks/id1146634772?mt=2) | [Player.fm](https://player.fm/series/legacy-code-rocks) | [Stitcher](https://www.stitcher.com/podcast/corgibytes-2/legacy-code-rocks) | [SoundCloud](https://soundcloud.com/andrea-goulet-651190405) | [Overcast](https://overcast.fm/itunes1146634772/legacy-code-rocks) | [Android](https://subscribeonandroid.com/legacycoderocks.libsyn.com/rss))
+* [Legacy Code Rocks](https://www.legacycode.rocks/) ([iTunes](https://itunes.apple.com/us/podcast/legacy-code-rocks/id1146634772?mt=2) | [Player.fm](https://player.fm/series/legacy-code-rocks) | [Overcast](https://overcast.fm/itunes1146634772/legacy-code-rocks) | [Android](https://subscribeonandroid.com/legacycoderocks.libsyn.com/rss))
 
   * **Description**: Legacy Code Rocks explores the world of modernizing existing software applications. Hosts Andrea Goulet and M. Scott Ford of Corgibytes are out to change the way you think about legacy code. If you’re like a lot of people, when you hear the words “legacy code” it conjures up images of big mainframes and archaic punch card machines. While that’s true — it only tells a small part of the story. The truth is, the code you leave behind is your legacy, so let's make it a good one.
   * **Host**: Andrea Goulet @[andreagoulet](https://twitter.com/andreagoulet), M. Scott Ford @[mscottford](https://twitter.com/mscottford)
@@ -979,12 +924,6 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Description**: Modern Web is a podcast that covers the latest news on topics such as EmberJS, ReactJS, AngularJS, ES2015, RxJS, Functional Reactive Programming, and more.
   * **Frequency**: 2/3 episodes per month
   * **Runtime**: 20 - 70 mins, regularly ~50 mins
-
-* [The MousePaw'dCast](https://mousepawmedia.com/news/podcast) ([iTunes](https://itunes.apple.com/us/podcast/mousepawdcast/id1242557040) | [Overcast](https://overcast.fm/itunes1242557040/mousepawdcast) | [Android](https://subscribeonandroid.com/mousepawmedia.com/rss/mousepawdcast.xml) | [iHeartRadio](https://www.iheart.com/podcast/428-MousePawdCast-28198080/) | [TuneIn](https://tunein.com/podcasts/Technology-Podcasts/MousePawdCast-p1002800/))
-
-  * **Description**: The official podcast of MousePaw Media, discussing game development, open source programming, and education.
-  * **Frequency**: Once a month
-  * **Runtime**: 40 - 70 mins, regularly ~65 mins
 
 * [MS Dev Show](https://msdevshow.com/)
 
@@ -1019,13 +958,6 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a week
   * **Runtime**: 10 - 20 mins, regularly ~10 mins
 
-* [Programming and Performance with Cliff Click](http://cliffc.org/blog/) [iTunes](https://itunes.apple.com/us/podcast/programming-and-performance-with-cliff-click/id1286422919)
-
-  * **Description**:  Various issues with Programming, Programmers, and Computer Performance.
-  * **Host**: Cliff Click @[cliff_click](https://twitter.com/cliff_click)
-  * **Frequency**: Once a week
-  * **Runtime**: 10 - 30 mins, regularly ~20 mins
-
 * [Programming Throwdown](http://www.programmingthrowdown.com/)
 
   * **Description**: Anything and everything related to software
@@ -1033,7 +965,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a month
   * **Runtime**: 50 - 90 mins, regularly ~70 mins
 
-* [The Rabbit Hole](http://therabbithole.libsyn.com/) ([iTunes](https://itunes.apple.com/us/podcast/the-rabbit-hole-an-inside-look-into-software-development/id1223811385) | [Overcast](https://overcast.fm/itunes1223811385/the-rabbit-hole-an-inside-look-into-software-development) | [Android](https://subscribeonandroid.com/therabbithole.libsyn.com/rss))
+* [The Rabbit Hole](https://www.radiofreerabbit.com) ([Overcast](https://overcast.fm/itunes1223811385/the-rabbit-hole-an-inside-look-into-software-development) | [Android](https://subscribeonandroid.com/therabbithole.libsyn.com/rss))
 
   * **Description**: Welcome to The Rabbit Hole, the definitive developers' podcast. If you are a software developer or technology leader looking to stay on top of the latest news in the software development world, or just want to learn actionable tactics to improve your day-to-day job performance, this podcast is for you.
   * **Host**: Dave Anderson @[dvndrsn](https://twitter.com/dvndrsn)
@@ -1066,7 +998,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Every Friday
   * **Runtime**: About an hour
 
-* [Software Engineering Daily](https://softwareengineeringdaily.com/category/all-episodes/exclusive-content/Podcast/)
+* [Software Engineering Daily](https://softwareengineeringdaily.com/)
 
   * **Description**: Podcasts on technical software topics
   * **Host**: Jeff Meyerson @[the_prion](https://twitter.com/the_prion)
@@ -1086,19 +1018,12 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a week
   * **Runtime**: 25 - 45 mins, regularly ~30 mins
 
-* [The Stack Overflow Podcast](https://stackoverflow.blog/podcasts/) ([iTunes](https://itunes.apple.com/us/podcast/the-stack-overflow-podcast/id1033688462?mt=2) | [Overcast](https://overcast.fm/itunes1033688462/the-stack-overflow-podcast) | [Android](http://subscribeonandroid.com/blog.stackexchange.com/feed/podcast/) | [SoundCloud](https://soundcloud.com/stack-exchange))
+* [The Stack Overflow Podcast](https://stackoverflow.blog/podcast) ([Overcast](https://overcast.fm/itunes1033688462/the-stack-overflow-podcast) | [Android](http://subscribeonandroid.com/blog.stackexchange.com/feed/podcast/) | [SoundCloud](https://soundcloud.com/stack-exchange))
 
   * **Description**: The Stack Overflow Podcast lets you listen in on what’s new with the world’s largest developer community.
   * **Host**: Joel Spolsky @[spolsky](https://twitter.com/spolsky), Jay Hanlon @[JayHanlon](https://twitter.com/JayHanlon), David Fullerton @[df07](https://twitter.com/df07), Ilana Yitzhaki @[ilanaesswhy](https://twitter.com/ilanaesswhy)
   * **Frequency**: Once a week
   * **Runtime**: 50 - 80 mins, regularly ~65 mins
-
-* [The Standup](http://www.standup.fm/)
-
-  * **Description**: A podcast that delves into the obstacles and successes involved in creating, running, and sustaining successful software side projects.
-  * **Host**: Jamie Wright @[jwright](https://twitter.com/jwright), Keith Thompson @[keiththomps](https://twitter.com/keiththomps)
-  * **Frequency**: Twice a month
-  * **Runtime**: 20 - 35 mins, regularly ~25 mins
 
 * [The Tech Guy](https://techguylabs.com/episodes)
 
@@ -1114,7 +1039,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Thrice a week
   * **Runtime**: 25 - 60 mins, regularly ~40 mins
 
-* [ThoughtWorks Podcasts](https://www.thoughtworks.com/podcasts) ([Soundcloud](https://soundcloud.com/thoughtworks)|[iTunes](https://itunes.apple.com/gb/podcast/thoughtworks/id881136697?mt=2)|[stitcher](https://www.stitcher.com/podcast/thoughtworks-podcast)|[RSS](https://thoughtworks.libsyn.com/rss))
+* [ThoughtWorks Podcasts](https://www.thoughtworks.com/podcasts) ([Soundcloud](https://soundcloud.com/thoughtworks)|[iTunes](https://itunes.apple.com/gb/podcast/thoughtworks/id881136697?mt=2)|[RSS](https://thoughtworks.libsyn.com/rss))
 
   * **Description**: The ThoughtWorks podcast plunges deep into the latest tech topics that have captured our imagination. Join our panel of senior technologists to explore the most important trends in tech today, get frontline insights into our work developing cutting-edge tech and hear more about how today’s tech megatrends will impact you.
   * **Host**: Dr Rebecca Parsons @[rebeccaparsons](https://twitter.com/rebeccaparsons), Mike Mason @[mikemasonca](https://twitter.com/mikemasonca), Neal Ford @[neal4d](https://twitter.com/neal4d), Zhamak Dehghani @[zhamakd](https://twitter.com/zhamakd), Alexey Bôas @[avboas79](https://twitter.com/avboas79)
@@ -1136,7 +1061,6 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Runtime**: 5 - 10 mins, regularly ~5 mins
 
 * [While True Talk](https://whiletruetalk.fm/) ([iTunes](https://itunes.apple.com/us/podcast/while-true-talk/id1448237381?mt=2) | [Overcast](https://overcast.fm/itunes1448237381/while-true-talk) | [Android](http://subscribeonandroid.com/feeds.podiant.co/whiletruetalk/rss.xml) | [Youtube](https://www.youtube.com/channel/UCFvBYp-A1l0KCqYtMgTXZNg?view_as=subscriber))
-
 
   * **Description**:  Two friends who've been coding professionally for a decade discuss what they've learned in the years since they went 'pro'!
   * **Host**: Jas Rajasansir, Richard Gill
@@ -1173,13 +1097,6 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a week
   * **Runtime**: 45 - 80 mins, regularly ~70 mins
 
-* [Go Gab](https://www.briefs.fm/go-gab)
-
-  * **Description**: Hosted by Nick Cox. A podcast about everything Go. We'll explore syntax, new libraries, its concurrency model, and what makes it unique. Anything Go-related is on the table!
-  * **Host**: Nick Cox
-  * **Frequency**: Once a week
-  * **Runtime**: 2 - 5 mins, regularly ~3 mins
-
 ## Groovy
 
 * [Groovy Podcast](https://groovypodcast.podbean.com)
@@ -1211,7 +1128,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Runtime**: 25 - 45 mins, regularly ~38 mins
 
 ## iOS
-* [Inside iOS Dev](https://insideiosdev.com/) ([Apple Podcasts](https://podcasts.apple.com/us/podcast/inside-ios-dev/id1231805301) | [Podyssey Podcasts](https://podyssey.fm/podcast/itunes1231805301-Inside-iOS-Dev))
+* [Inside iOS Dev](https://insideiosdev.com/) ([Apple Podcasts](https://podcasts.apple.com/us/podcast/inside-ios-dev/id1231805301))
 
   * **Description**: A weekly show about real world iOS development for professional iOS developers.
   * **Host**: Alex Bush @[alex_v_bush](https://twitter.com/alex_v_bush), Andrew Rohn
@@ -1225,7 +1142,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a quarter
   * **Runtime**: 15 - 20 mins, regularly ~15 mins
 
-* [iOS Dev Discussions - Sean Allen](https://anchor.fm/seanallen/support) ([Apple Podcasts](https://podcasts.apple.com/us/podcast/ios-dev-discussions-sean-allen/id1426167395?ign-mpt=uo%3D4&mt=2) | [Google Podcasts](https://podcasts.google.com/feed/aHR0cHM6Ly9hbmNob3IuZm0vcy81OTcxMzc4L3BvZGNhc3QvcnNz) | [Podyssey Podcasts](https://podyssey.fm/podcast/itunes1426167395-iOS-Dev-Discussions---Sean-Allen))
+* [iOS Dev Discussions - Sean Allen](https://anchor.fm/seanallen/support) ([Podyssey Podcasts](https://podyssey.fm/podcast/itunes1426167395-iOS-Dev-Discussions---Sean-Allen))
 
   * **Description**: Discussing the world of iOS Development and the latest news in Swift.
   * **Host**: Sean Allen @[seanallen_dev](https://twitter.com/seanallen_dev)
@@ -1238,7 +1155,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a week
   * **Runtime**: 30 - 70 mins, regularly ~50 mins
 
-* [More Than Just Code](http://mtjc.fm/)
+* [More Than Just Code](https://shows.acast.com/mtjc-1)
 
   * **Description**: A show about mobile development (& for those of you driving at home.)
   * **Host**: Jaime Lopez @[devwiththehair](https://twitter.com/devwiththehair), Mark Rubin @[smappsoft](https://twitter.com/smappsoft),  Tim Mitra @[timmitra](https://twitter.com/timmitra)
@@ -1267,13 +1184,6 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Runtime**: 20 - 60 mins, regularly ~40 mins
   
 ## Ionic
-
-* [Bet on the Web](https://betontheweb.ionicframework.com)
-
-  * **Description**: Chat from the core Ionic team about a variety of topics through the lens of the Open Web.
-  * **Host**: Matt Netkow @[dotNetkow](https://twitter.com/dotNetkow), Mike Hartington @[mhartington](https://twitter.com/mhartington)
-  * **Frequency**: Varies
-  * **Runtime**: 15 - 40 mins, regularly ~40 mins
 
 * [Ionic Tips Weekly and Tutorials](https://www.youtube.com/user/LittlejTFS) | [Joshua Morony](https://www.joshmorony.com)
 
@@ -1312,7 +1222,6 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Approximately once a month
   * **Runtime**: 25 - 70 mins, regularly ~50 mins
 
-
 ## JavaScript
 
 * [iteration](http://www.iterationpodcast.com/) ([iTunes](https://itunes.apple.com/us/podcast/iteration/id1321529167?mt=2) | [Spotify](https://open.spotify.com/show/4yw0xZLBNlgtibNITY99K1))
@@ -1321,12 +1230,12 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a week
   * **Runtime**: 30 - 60 mins, regularly ~40 mins
 
-* [Javascript Jabber](https://devchat.tv/js-jabber) ([iTunes](https://itunes.apple.com/us/podcast/javascript-jabber/id496893300?mt=2) | [Stitcher](https://www.stitcher.com/podcast/ruby-rogues/javascript-jabber))
+* [Javascript Jabber](https://devchat.tv/js-jabber) ([iTunes](https://itunes.apple.com/us/podcast/javascript-jabber/id496893300?mt=2))
 
   * **Frequency**: Once a week
   * **Runtime**: 20 - 65 mins, regularly ~50 mins
 
-* [JavaScript Air](https://javascriptair.com/) ([Youtube](https://www.youtube.com/channel/UCJYTMGbtBliMSG8gadRHK2Q) | [iTunes](https://itunes.apple.com/us/podcast/javascript-air/id1066446588) | [Pocket Cast](http://pca.st/javaair))
+* [JavaScript Air](https://javascriptair.com/) ([Youtube](https://www.youtube.com/channel/UCJYTMGbtBliMSG8gadRHK2Q) | [Pocket Cast](http://pca.st/javaair))
 
   * **Description**: The live broadcast podcast all about JavaScript. The episodes run over Hangouts on Air live and get uploaded to YouTube and an audio podcast afterward. Topics include all things around JavaScript and Web Development.
   * **Host**: Kent C. Dodds @[kentcdodds](https://twitter.com/kentcdodds)
@@ -1377,20 +1286,14 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
 
 ### Node.js
 
-* [NodeUp](http://nodeup.com/)
-
-  * **Description**: Podcast about Node.js
-  * **Frequency**: Various
-  * **Runtime**: 20 - 100 mins, regularly ~60 mins
-
 ### React.js
 
-* [5 minutes of React podcast](https://5minreact.audio/) ([iTunes](https://itunes.apple.com/ru/podcast/5-minutes-of-react/id1232187990?mt=2&at=1010lwCk&l=en) | [Android](http://www.subscribeonandroid.com./feeds.soundcloud.com/users/soundcloud:users:304879382/sounds.rss) | [SoundCloud](https://soundcloud.com/5minreact_audio) | [YouTube](https://www.youtube.com/channel/UC43OeCrRbp6hSEnNZWIHOGg/videos?flow=list&live_view=500&view=0&sort=dd))
+* 5 minutes of React podcast ([iTunes](https://itunes.apple.com/ru/podcast/5-minutes-of-react/id1232187990?mt=2&at=1010lwCk&l=en) | [Android](http://www.subscribeonandroid.com./feeds.soundcloud.com/users/soundcloud:users:304879382/sounds.rss) | [SoundCloud](https://soundcloud.com/5minreact_audio) | [YouTube](https://www.youtube.com/channel/UC43OeCrRbp6hSEnNZWIHOGg/videos?flow=list&live_view=500&view=0&sort=dd))
   * **Description**: Podcast about React hot topics and JavaScript ecosystem.
   * **Frequency**: Few times in a quarter
   * **Runtime**: 2 - 15 mins, regularly ~5 mins
 
-* [React Native Radio](https://devchat.tv/react-native-radio) ([iTunes](https://itunes.apple.com/us/podcast/react-native-radio/id1058647602?mt=2) | [Stitcher](https://www.stitcher.com/podcast/ruby-rogues/react-native-radio?refid=stpr))
+* [React Native Radio](https://devchat.tv/react-native-radio) ([iTunes](https://itunes.apple.com/us/podcast/react-native-radio/id1058647602?mt=2))
   * **Description**: React Native Radio Podcast
   * **Frequency**: Once a week
   * **Runtime**: 25 - 60 mins, regularly ~45 mins
@@ -1401,12 +1304,11 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a week
   * **Runtime**: 35 - 60 mins, regularly ~40 mins
 
-* [React Roundup](https://devchat.tv/react-round-up/) ([iTunes](https://itunes.apple.com/us/podcast/react-round-up/id1364741140) | [Stitcher](https://www.stitcher.com/podcast/ruby-rogues/react-round-up) | [RSS](http://feeds.feedwrench.com/react-round-up.rss))
+* [React Roundup](https://devchat.tv/react-round-up/) ([iTunes](https://itunes.apple.com/us/podcast/react-round-up/id1364741140))
   * **Description**: Discussions and Interviews about React hosted by Charles Max Wood.
   * **Host**: Charles Max Wood @[cmaxw](https://twitter.com/cmaxw)
   * **Frequency**: Once a week
   * **Runtime**: 45 - 75 mins, regularly ~60 mins
-
 
 ### Vue.js
 
@@ -1448,7 +1350,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
 
 ## Kubernetes
 
-* [Kubernetes Podcast](http://kubernetespodcast.com) ([iTunes](https://itunes.apple.com/us/podcast/kubernetes-podcast-from-google/id1370049232?mt=2) | [Google Podcasts](https://www.google.com/podcasts?feed=aHR0cHM6Ly9rdWJlcm5ldGVzcG9kY2FzdC5jb20vZmVlZHMvYXVkaW8ueG1s) | [Overcast](https://overcast.fm/itunes1370049232/kubernetes-podcast-from-google) | [Spotify](https://open.spotify.com/show/0AsnxlMtXRUEeZkIO0ScpJ))
+* [Kubernetes Podcast](http://kubernetespodcast.com) ([iTunes](https://itunes.apple.com/us/podcast/kubernetes-podcast-from-google/id1370049232?mt=2) | [Overcast](https://overcast.fm/itunes1370049232/kubernetes-podcast-from-google) | [Spotify](https://open.spotify.com/show/0AsnxlMtXRUEeZkIO0ScpJ))
 
   * **Description**: The Kubernetes Podcast from Google is a weekly news and interview show with insight from the Kubernetes community.  Guests have included project founders, vendor executives, end users, community members and more.
   * **Frequency**: Once a week
@@ -1469,7 +1371,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Various
   * **Runtime**: 10 - 30 mins
   
-* [Real World Serverless](https://www.realworldserverless.com) ([iTunes](https://podcasts.apple.com/gb/podcast/real-world-serverless-with-theburningmonk/id1499753495) | [Google Podcasts](https://podcasts.google.com/?feed=aHR0cHM6Ly9mZWVkcy5idXp6c3Byb3V0LmNvbS84Nzc3NDcucnNz) | [Overcast](https://overcast.fm/itunes1499753495/real-world-serverless-with-theburningmonk) | [Spotify](https://open.spotify.com/show/4Ts4BGGcQvwtvwF0XXq0nE) | [Stitcher](https://www.stitcher.com/podcast/real-world-serverless-with-theburningmonk))
+* [Real World Serverless](https://www.realworldserverless.com) ([iTunes](https://podcasts.apple.com/gb/podcast/real-world-serverless-with-theburningmonk/id1499753495) | [Overcast](https://overcast.fm/itunes1499753495/real-world-serverless-with-theburningmonk) | [Spotify](https://open.spotify.com/show/4Ts4BGGcQvwtvwF0XXq0nE))
 
   * **Description**: A podcast where panelists talk about real-world use of Serverless technologies from engineers who work with them day-to-day. They're discussing use cases, why they chose serverless and the pain points and challenges they face. If you want to know what it's REALLY like to work with serverless, this is the show for you.
   * **Host**: Yan Cui ([@theburningmonk](https://twitter.com/theburningmonk))
@@ -1504,20 +1406,13 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a week
   * **Runtime**: 20 - 30 mins, regularly 30 mins
 
-* [Linux Headlines](https://linuxheadlines.show/)
-
-  * **Description**: Linux and open source headlines every weekday, in under 3 minutes.
-  * **Host**: Chris Fisher @[ChrisLAS](https://twitter.com/chrislas), Wes Payne @[wespayne](https://twitter.com/wespayne), Drew DeVore @[drewofdoom](https://twitter.com/drewofdoom)
-  * **Frequency**: Daily
-  * **Runtime**: 3 mins or less
-
 * [Late Night Linux](https://latenightlinux.com/)
 
   * **Description**: Podcast focusing on opinions and Linux news hosted by Joe, Félim, Graham and Will. Knowledgeable insight and commentary keep the show fresh and interesting
   * **Frequency**: Bi-weekly
   * **Runtime**: 45 mins - 1 hour, regularly 1 hour
 
-* [Linux Unplugged](https://www.jupiterbroadcasting.com/show/linuxun/)
+* [Linux Unplugged](https://www.jupiterbroadcasting.com/tags/linux-unplugged/)
 
   * **Description**: The Linux Action Show with no prep, no limits, and tons of opinion. An open show powered by community LINUX Unplugged takes the best attributes of open collaboration and focuses them into a weekly lifestyle show about Linux.
   * **Host**: Joe Ressington @[joeressington](https://twitter.com/joeressington), Félim Whiteley @[felimwhiteley](https://twitter.com/felimwhiteley), Graham Morrison @[degville](https://twitter.com/degville), Will Cooke @[8none1](https://twitter.com/8none1)
@@ -1533,7 +1428,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once or twice every month
   * **Runtime**: 35 - 70 mins, regularly ~50 mins
 
-* [The PHP Roundtable](http://feeds.feedburner.com/PhpRoundtable)
+* [The PHP Roundtable](https://phproundtable.com/about-us)
 
   * **Description**: The PHP Roundtable is a podcast of web developers discussing PHP, JavaScript, community, open source, and anything else PHP nerds care about.
   * **Frequency**: About once every month.
@@ -1546,20 +1441,13 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a week
   * **Runtime**: 35 - 80 mins, regularly ~60 mins
 
-* [RunGeekRadio](https://rungeekradio.com)
-
-  * **Description**: Adam Culp talks a few minutes about running, then mostly about something PHP related.
-  * **Host**: Adam Culp @[adamculp](https://twitter.com/adamculp)
-  * **Frequency**: Once a month
-  * **Runtime**: 15 - 20 mins, regularly ~20 mins
-
 * [Sound of Symfony](http://feed.soundofsymfony.com/rss)
 
   * **Description**: The unofficial Symfony podcast.
   * **Frequency**: Various
   * **Runtime**: 55 - 90 mins, regularly ~65 mins
 
-* [That Podcast](https://thatpodcast.io) ([iTunes](https://thatpodcast.io/itunes.rss) | [Spotify](https://open.spotify.com/show/3XYrUZnOFi4dV2aM3PxnYc))
+* That Podcast ([Spotify](https://open.spotify.com/show/3XYrUZnOFi4dV2aM3PxnYc))
 
   * **Description**: Beau and Dave talking about life as dads, programmers, and entrepreneurs.
   * **Host**: Beau Simensen @[beausimensen](https://twitter.com/beausimensen), Dave Marshall @[davedevelopment](https://twitter.com/davedevelopment)
@@ -1590,7 +1478,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
 
 ## Python
 
-* [Friday Afternoon Deploy](https://friday.hirelofty.com/) ([iTunes](https://itunes.apple.com/us/podcast/friday-afternoon-deploy/id1441215128?mt=2&l=en) | [Spotify](https://open.spotify.com/show/61A2PUqpAI4lkdBVeMUjEP) | [RSS](https://feeds.buzzsprout.com/223293.rss))
+* Friday Afternoon Deploy ([iTunes](https://itunes.apple.com/us/podcast/friday-afternoon-deploy/id1441215128?mt=2&l=en) | [Spotify](https://open.spotify.com/show/61A2PUqpAI4lkdBVeMUjEP))
   * **Description**: A podcast about the culture and chaos of software engineering. @[LoftyLabs](https://twitter.com/loftylabs) devs make software then discuss our regrets on Fridays.
   * **Host**: Tyrel Denison @[TyrelDenison](https://twitter.com/tyreldenison), Casey Kinsey @[quesokinsey](https://twitter.com/quesokinsey), Alan Fraley and Hayden Luckenbach
   * **Frequency**: Once a week
@@ -1616,7 +1504,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a week
   * **Runtime**: 35 - 80 mins, regularly ~55 mins
 
-* [Test and Code](https://testandcode.com/)
+* [Test and Code](https://podcasts.apple.com/us/podcast/test-code/id1029487211)
   * **Description**: Test and Code is a podcast that focuses on testing in particular and Python in general.
   * **Host**: Brian Okken @[brianokken](https://twitter.com/brianokken)
   * **Frequency**: Various
@@ -1637,7 +1525,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a week
   * **Runtime**: 20 - 60 mins, regularly ~40 mins
 
-* [Django-Riffs](https://www.mattlayman.com/django-riffs/) ([iTunes](https://podcasts.apple.com/us/podcast/django-riffs/id1497248397), [Spotify](https://open.spotify.com/show/1RtdveQIz5m5MqLKPWbhnD?si=9ae04ec16dda474d))
+* Django-Riffs ([iTunes](https://podcasts.apple.com/us/podcast/django-riffs/id1497248397), [Spotify](https://open.spotify.com/show/1RtdveQIz5m5MqLKPWbhnD?si=9ae04ec16dda474d))
 
   * **Description**: Django Riffs is a podcast for learning web application development in Python using the Django web framework. We explore all of Django's features to equip listeners with the knowledge to build a web app.
   * **Host**: Matt Layman @[@mblayman](https://twitter.com/mblayman))
@@ -1676,26 +1564,19 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
   * **Frequency**: Once a week
   * **Runtime**: 25 - 110 mins, regularly ~60 mins
 
-* [Remote Ruby](https://remoteruby.transistor.fm/)
+* [Remote Ruby](https://www.remoteruby.com/)
 
   * **Description**: Ruby and Rails
   * **Host**: Chris Oliver @[excid3](https://twitter.com/excid3) and Jason Charnes @[jmcharnes](https://twitter.com/jmcharnes)
   * **Frequency**: Once a week
   * **Runtime**: 34 - 61 mins, regularly ~50 mins
 
-* [Ruby on Rails Podcast](http://5by5.tv/rubyonrails)
+* [Ruby on Rails Podcast](https://www.therubyonrailspodcast.com/)
 
   * **Description**: Conversation about Ruby on Rails, open source software, and the programming profession.
   * **Host**: Brittany Martin @[BrittJMartin](https://twitter.com/BrittJMartin)
   * **Frequency**: Once a month.
   * **Runtime**: 5 - 110 mins, regularly ~45 mins
-
-* [The Ruby Testing Podcast](http://www.rubytestingpodcast.com/)
-
-  * **Description**: On the Ruby Testing Podcast we discuss how to get started with testing as well as how to write better, more effective tests.
-  * **Host**: Jason Swett @[jasonswett](https://twitter.com/jasonswett)
-  * **Frequency**: Various
-  * **Runtime**: 30 - 60 mins, regularly ~45 mins
 
 ## Rust
 
@@ -1740,7 +1621,7 @@ More .NET Podcasts can be found on [The Sound of .NET](https://thesoundof.net/)
 penetration testing, blue teaming and building a career in security.  
 The podcast also features in-depth interviews with industry leaders who 
 share their insights, tools, tips and tricks for being a successful 
-security engineer. See [Github](https://gist.github.com/braimee/2ef29a7732bdb0e77a6779c42a31bf68) too.
+security engineer.
   * **Host**: Brian Johnson
   * **Frequency**: Once a week
   * **Runtime**: 7 mins
@@ -1762,13 +1643,13 @@ security engineer. See [Github](https://gist.github.com/braimee/2ef29a7732bdb0e7
   * **Frequency**: Every 2/3 Months
   * **Runtime**: 30 - 60 mins, regularly ~45 mins
 
-* [CYBER](https://motherboard.vice.com/en_us/topic/cyber)
+* [CYBER](https://podcasts.apple.com/us/podcast/cyber/id1441708044)
 
   * **Description**: Hacking. Hackers. Disinformation campaigns. Encryption. The Cyber. This stuff gets complicated really fast, but Motherboard spends its time embedded in the infosec world so you don't have to. Host Ben Makuch talks every week to Motherboard reporters Lorenzo Franceschi-Bicchierai and Joseph Cox about the stories they're breaking and to the industry's most famous hackers and researchers about the biggest news in cybersecurity.
   * **Frequency**: Once a week
   * **Runtime**: 15 - 45 mins, regularly ~30 mins
   
-* [Cyber Security Sauna](https://www.f-secure.com/en/business/podcasts/cyber-security-sauna)
+* [Cyber Security Sauna](https://cybersecuritysauna.libsyn.com/website/2022)
   * **Description**: We invite you to Cyber Security Sauna (#CyberSauna), a podcast bringing you expert guests with sizzling insight into the latest information security trends and topics. F-Secure's self-proclaimed "cyber translator" Janne Kauhanen hosts the show to make sure you know all you need to about the hotter-than-ever infosec game.
   * **Host**: Janne Kauhanen, F-Secure
   * **Frequency**: Irregular, at least once a month
@@ -1815,20 +1696,6 @@ can be found by searching detections on almost all major podcast providers.
   * **Frequency**: Once a fortnight
   * **Runtime**: 30 - 45 mins
 
-* [State of the Hack](https://www.fireeye.com/current-threats/state-of-the-hack.html)
-  * **Description**: State of the Hack is FireEye’s monthly series, that discusses the 
-latest in information security, digital forensics, incident response, 
-cyber espionage, APT attack trends, and tales from the front lines of 
-significant targeted intrusions.
-  * **Host**: Christopher Glyer (@cglyer) and Nick Carr (@itsreallynick)
-  * **Frequency**: Monthly
-  * **Runtime**: 20 - 60 mins
-
-* [The Many Hats Club](https://themanyhats.club/)
-  * **Description**: An information security focused group of individuals from all walks of life
-  * **Frequency**: Irregular
-  * **Runtime**: Approximately 2 hours
-
 * [Open Source Security Podcast](https://www.opensourcesecuritypodcast.com/)
   * **Description**: A security podcast geared towards those looking to better understand security topics of the day.
   * **Host**: Kurt Seifried @[kurtseifried](https://twitter.com/kurtseifried) and Josh Bressers @[joshbressers](https://twitter.com/joshbressers)
@@ -1853,13 +1720,6 @@ significant targeted intrusions.
   * **Frequency**: Bi-Weekly
   * **Runtime**: ~40 mins
 
-* [Privacy, Security, & OSINT Show by IntelTechniques](https://inteltechniques.com/podcast.html)
-   * **Description**: This weekly podcast presents ideas to help you become digitally 
-invisible, stay secure from cyber threats, and make you a better online investigator.
-  * **Host**: Michael Bazzell
-  * **Frequency**: Once a week
-  * **Runtime**: 20 - 70 mins 
-
 * [Purple Squad Security](https://purplesquadsec.com/)
   * **Description**: Information Security, InfoSec, CyberSec, Cyber, Security, whatever you call it, we talk about it! From mobiles and desktops to data centers and the cloud, Purple Squad Security is here to help and give back to our community of information security professionals.
   * **Frequency**: Once a week
@@ -1871,11 +1731,6 @@ invisible, stay secure from cyber threats, and make you a better online investig
   * **Host**: Patrick Gray @[riskybusiness](https://twitter.com/riskybusiness)
   * **Frequency**: Once a week
   * **Runtime**: 30 - 70 mins, regularly ~60 mins
-
-* [Security in Five](https://www.binaryblogger.com/)
-  * **Description:**: Security In 5 brings you security news, tips and opinions on information IT and general security in about five minutes. Straight and to the point information in a timeframe you can easily listen to in one sitting. Whether you are a security professional or someone that wants to keep personal data safe this podcast will cover everyone. Be aware, be safe, welcome to Security In 5.
-  * **Frequency**: Daily
-  * **Runtime**: 5-10 Minutes
 
 * [Security Now](https://twit.tv/shows/security-now)
 
@@ -1932,25 +1787,19 @@ invisible, stay secure from cyber threats, and make you a better online investig
   * **Frequency**: Approximately twice per month
   * **Runtime**: 30 - 45 mins, regularly ~30 mins
 
-* [RBCS | Software Testing Podcast](https://rbcs-us.com/resources/podcast/)
-
-  * **Description**: The RBCS podcast allows you to stay current on important topics in software testing and training. Subscribe for the RBCS software testing podcast and, about twice a month, you'll learn something new and interesting. Rex will share important lessons learned from RBCS' consulting, training, and expert services engagements. Listen while exercising, going for a walk, shopping, or driving, and become a more informed software tester.
-  * **Frequency**: Once a month
-  * **Runtime**: 20 mins - 1,5 hour
-
-* [Software Testing Podcast by KiwiQA](https://podcast.kiwiqa.com/)
+* [Software Testing Podcast by KiwiQA](https://softwaretestingpodcast.com)
 
   * **Description**: Welcome to KiwiQA Podcast, delivering fundamentals of software testing to help you build your knowledge and navigate the world of software testing. Lets's talk Software Quality & Testing.
   * **Frequency**: Once a month
   * **Runtime**: Around 7 minutes
 
-* [Test & Code - Podcast](https://testandcode.com/episodes)
+* [Test & Code - Podcast](https://podcasts.apple.com/us/podcast/test-code/id1029487211)
 
   * **Description**: Test and Code is a podcast produced by Brian Okken that discusses software testing when you program with the Python programming language. It focuses on testing and process questions like How do I know it works?, How do I effectively test? and the like.
   * **Frequency**: 1 - 3  episodes per month
   * **Runtime**: 30 mins -  60 mins, regularly ~30 mins
 
-* [Test Talks](https://www.joecolantonio.com/testtalks/)
+* [Test Talks](https://testguild.com/podcasts/automation/)
 
   * **Description**: The podcast dedicated to testing automation experts, it goes through a wide variety of subjects - tools, trends, patterns etc.
   * **Host**:  Joe Colantonio @[jcolantonio](https://twitter.com/jcolantonio)
@@ -1979,13 +1828,6 @@ invisible, stay secure from cyber threats, and make you a better online investig
   * **Frequency**: Once a week
   * **Runtime**: 35 - 145 mins, regularly ~70 mins
 
-* [The Swift Community Podcast](https://www.swiftcommunitypodcast.org)
-
-  * **Description**: A podcast for the Swift community, by the Swift community.
-  * **Host**: Garric Nahapetian @[garricn](https://twitter.com/garricn), Bas Broek @[BasThomas](https://twitter.com/BasThomas), Chris Lattner @[clattner_llvm](https://twitter.com/clattner_llvm)
-  * **Frequency**: Irregular
-  * **Runtime**: ~60 mins
-
 * [Swift over Coffee](https://anchor.fm/swiftovercoffee)
 
   * **Description**: Swift over Coffee is a podcast that helps you keep your Swift skills up to date the easy way, hosted by Paul Hudson and Sean Allen.
@@ -1993,7 +1835,7 @@ invisible, stay secure from cyber threats, and make you a better online investig
   * **Frequency**: Every other Monday
   * **Runtime**: 24 - 30 mins, regularly ~28 mins
 
-* Swift Unwrapped ([By Spec](https://spec.fm/podcasts/swift-unwrapped) | [iTunes](https://itunes.apple.com/us/podcast/swift-unwrapped/id1209817203?mt=2))
+* Swift Unwrapped ([By Spec](https://swiftunwrapped.github.io) | [iTunes](https://itunes.apple.com/us/podcast/swift-unwrapped/id1209817203?mt=2))
 
   * **Description**: An audio spinoff of Swift Weekly Brief and discussions on the Swift programming language.
   * **Frequency**: Once a week
@@ -2001,21 +1843,7 @@ invisible, stay secure from cyber threats, and make you a better online investig
 
 ## Web development
 
-* [Chance the Developer](https://chancethedev.com/)
-
-  * **Description**: No idea where I'm going with this. Join me as I ramble on about web development and talk to people who are much more talented than I am.
-  * **Host**: Chance Strickland @[chancethedev](https://twitter.com/chancethedev)
-  * **Frequency**: Once a week
-  * **Runtime**: 25 - 65 mins, regularly ~30 mins
-
-* [Dads in Development](http://www.dadsindev.com/)
-
-  * **Description**: A podcast about raising children, web development, remote work, and health.
-  * **Host**: David Hemphil @[davidhemphill](https://twitter.com/davidhemphill), Andrew Del Prete @[AndrewDelPrete](https://twitter.com/AndrewDelPrete)
-  * **Frequency**: Approximately once a month
-  * **Runtime**: 25 - 75 mins, regularly ~50 mins
-
-* [devMode.fm](https://devmode.fm/) ([iTunes](https://itunes.apple.com/us/podcast/devmode-fm/id1323364824?mt=2) | [Google Play](https://play.google.com/music/m/Ijjc3udlxfsiqqilxxs7k2pqrbu?t=devModefm))
+* [devMode.fm](https://devmode.fm/) ([iTunes](https://itunes.apple.com/us/podcast/devmode-fm/id1323364824?mt=2))
 
   * **Description**: a bi-weekly podcast dedicated to the tools, techniques, and technologies used in modern web development.
   * **Host**: Andrew Welch @[nystudio107](https://twitter.com/nystudio107), Patrick Harrington @[p_harrington83](https://twitter.com/p_harrington83), Jonathan Melville @[jonmelville](https://twitter.com/jonmelville), Michael Rog @[michaelrog](https://twitter.com/michaelrog), Earl Johnston, Marion Newlevant @[marionnewlevant](https://twitter.com/marionnewlevant), Lauren Dorman @[laurendorman](https://twitter.com/laurendorman) and Matt Stein @[mattrambles](https://twitter.com/mattrambles)
@@ -2028,21 +1856,21 @@ invisible, stay secure from cyber threats, and make you a better online investig
   * **Frequency**: Once a week
   * **Runtime**: 20 - 45 mins, regularly ~30 mins
 
-* [The Drunken UX Podcast](https://drunkenux.com/) ([Google Play](https://play.google.com/music/listen?u=0#/ps/I24xc7c5pgs76paxxaddd4asigi) | [iTunes](https://itunes.apple.com/us/podcast/the-drunken-ux-podcast/id1335183280?mt=2) | [Overcast](https://overcast.fm/itunes1335183280/the-drunken-ux-podcast) | [Stitcher](https://www.stitcher.com/podcast/fienen/the-drunken-ux-podcast))
+* [The Drunken UX Podcast](https://drunkenux.com/) ([Overcast](https://overcast.fm/itunes1335183280/the-drunken-ux-podcast))
 
   * **Description**: Two web development veterans share drinks and experiences while investigating techniques, tools, and technology to help others learn and grow as frontend developers.
   * **Host**: Michael Fienen @[fienen](https://twitter.com/fienen), Aaron Hill @[aaronmhill](https://twitter.com/aaronmhill)
   * **Frequency**: Every other week for the main segment, additional interviews and roundups about 3 times a month
   * **Runtime**: 60 - 90 mins, regularly ~80 mins
 
-* [Friends Talk Frontend](https://friendstalkfrontend.com/) ([iTunes](https://itunes.apple.com/us/podcast/friends-talk-frontend/id1190447982) | [Overcast](https://overcast.fm/itunes1190447982/friends-talk-frontend) | [Android](https://subscribeonandroid.com/feeds.soundcloud.com/users/soundcloud:users:278649100/sounds.rss))
+* [Friends Talk Frontend](https://friendstalkfrontend.com/) ([Overcast](https://overcast.fm/itunes1190447982/friends-talk-frontend) | [Android](https://subscribeonandroid.com/feeds.soundcloud.com/users/soundcloud:users:278649100/sounds.rss))
 
   * **Description**: Talking to amazing people about their habits, how they got to where they are now, and what their day-to-day life is like. We also talk about random shit.
   * **Host**: Katherine Shaw @[Katherraptor](https://twitter.com/Katherraptor), Jag Talon @[ftfpod](https://twitter.com/ftfpod)
   * **Frequency**: Approximately once a month
   * **Runtime**: 30 - 80 mins, regularly ~55 mins
   
-* [The Front End](https://thefrontendpodcast.site/) ([Google Play](https://www.google.com/podcasts?feed=aHR0cHM6Ly9hbmNob3IuZm0vcy8xM2IxMjNhNC9wb2RjYXN0L3Jzcw==) | [iTunes](https://podcasts.apple.com/gb/podcast/the-front-end/id1499349107) | [Overcast](https://overcast.fm/itunes1499349107/the-front-end) | [Anchor](https://anchor.fm/s/13b123a4/podcast/rss))
+* [The Front End](https://thefrontendpodcast.site/) ([iTunes](https://podcasts.apple.com/gb/podcast/the-front-end/id1499349107) | [Overcast](https://overcast.fm/itunes1499349107/the-front-end) | [Anchor](https://anchor.fm/s/13b123a4/podcast/rss))
 
   * **Description**: Explores the in's and out's of life as a developer. We delve into challenging topics around modern-day development and technology including learning and professional growth, programming languages, frameworks, tools, techniques, UX/UI, and careers.
   * **Host**: Rob Kendal @[kendalmintcode](https://twitter.com/kendalmintcode)
@@ -2061,7 +1889,7 @@ invisible, stay secure from cyber threats, and make you a better online investig
   * **Frequency**: Once a week
   * **Runtime**: 30 - 95 mins, regularly ~55 mins
 
-* [Frontside Podcast](https://frontside.io/podcast/)
+* [Frontside Podcast](https://frontside.com/podcast/)
 
   * **Description**: Dedicated to the art and science of thoughtfully executed software development.
   * **Frequency**: Once or twice a month
@@ -2074,7 +1902,7 @@ invisible, stay secure from cyber threats, and make you a better online investig
   * **Frequency**: Twice a month
   * **Runtime**: 30 - 90 mins, regularly ~55 mins
 
-* [HTML All The Things](https://www.htmlallthethings.com/hub/Podcast)
+* [HTML All The Things](https://podcast.htmlallthethings.com/)
 
   * **Description**: The adventures of Matt Lawrence and Mike Karan through the world of web development, web design, and small business management.
   * **Frequency**: Once a week
@@ -2086,12 +1914,6 @@ invisible, stay secure from cyber threats, and make you a better online investig
   * **Frequency**: Approximately once a month
   * **Runtime**: 15 - 70 mins, regularly ~50 mins
 
-* [Inspect](https://inspect.fm/)
-  * **Description**: A Podcast about Design + Development.
-  * **Host**: Ajay Karwal @[ajaykarwal](https://twitter.com/ajaykarwal/), Kay Mankoo @[weared3lve](https://twitter.com/weared3lve/)
-  * **Frequency**: Once a fortnight
-  * **Runtime**: 30 - 60 mins, regularly ~50 mins
-  
 * [JAMStack Radio](https://www.heavybit.com/library/podcasts/jamstack-radio/) ([iTunes](https://itunes.apple.com/us/podcast/jamstack-radio/id1148797643) | [Overcast](https://overcast.fm/itunes1148797643/jamstack-radio) | [Android](https://subscribeonandroid.com/www.heavybit.com/category/library/podcasts/jamstack-radio/feed))
 
   * **Description**: A show all about the JAMstack, a new way to build fast & secure apps or websites.
@@ -2139,7 +1961,6 @@ invisible, stay secure from cyber threats, and make you a better online investig
   * **Host**: Wes Bos @[wesbos](https://twitter.com/wesbos), Scott Tolinski @[stolinski](https://twitter.com/stolinski)
   * **Frequency**: Twice a week
   * **Runtime**: 20 - 80 mins, regularly ~60 mins
-
 
 ## License
 
