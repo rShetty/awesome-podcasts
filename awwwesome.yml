@@ -1,0 +1,7 @@
+title: Awesome Podcasts
+description: Podcasts for software engineers
+read:
+  hide:
+    - Supported languages
+theme:
+  name: newspaper
