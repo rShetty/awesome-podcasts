@@ -1,0 +1,24 @@
+name: Site
+on:
+  push:
+    branches: [master]
+    paths: [README.md, awwwesome.yml, .github/workflows/site.yml]
+  pull_request:
+    paths: [README.md, awwwesome.yml, .github/workflows/site.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site-${{ github.ref }}
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment: ${{ github.event_name != 'pull_request' && 'github-pages' || '' }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: awesome-pages/awwwesome@v0
